@@ -1,0 +1,21 @@
+.task-container {
+    text-align: center;
+    margin: 50px auto;
+    width: 350px;
+}
+
+input {
+    padding: 10px;
+    width: 65%;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
